@@ -1,7 +1,7 @@
 ## Hi, I'm Moutasem 👋
 
-Backend developer focused on **Java / Spring Boot** and **Laravel**. I like the hard parts of
-backend work: concurrency, transactions, and keeping data correct under load.
+Backend developer working with **Java / Spring Boot** and **Laravel**. I focus on concurrency,
+transactional integrity and systems that stay correct under heavy load.
 Final-year Software Engineering student at Damascus University.
 
 ### Featured projects
